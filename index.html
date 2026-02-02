@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Photo Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Open+Sans&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  <header class="hero" id="home">
+    <nav class="navbar sticky">
+      <h1 class="logo">Photo<span>Studio</span></h1>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#tours">Tours</a></li>
+        <li><a href="#portraits">Portraits</a></li>
+        <li><a href="#book">Book</a></li>
+        <li><button id="darkToggle">🌙</button></li>
+      </ul>
+    </nav>
+    <div class="hero-content" data-aos="fade-up">
+      <h2>Capture the Best Moments of Life</h2>
+      <p>Believe in life, love, and dreams through a lens</p>
+      <a href="#book" class="btn">Book a Session</a>
+    </div>
+  </header>
+
+  <section id="about" class="section about" data-aos="fade-up">
+    <div class="container">
+      <img src="images/photographer.jpg" alt="Photographer">
+      <div class="text">
+        <h3>Who We Are</h3>
+        <p>We are storytellers using light. From portraits to scenic tours, we specialize in capturing emotion and energy with every click. Let us turn your moments into lasting art.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tours" class="section tours" data-aos="fade-right">
+    <div class="container">
+      <h3>Photo Tours</h3>
+      <div class="tour-gallery">
+        <img src="images/tour1.jpg" alt="Tour 1" data-aos="zoom-in">
+        <img src="images/tour2.jpg" alt="Tour 2" data-aos="zoom-in">
+        <img src="images/tour3.jpg" alt="Tour 3" data-aos="zoom-in">
+      </div>
+    </div>
+  </section>
+
+  <section id="portraits" class="section portraits" data-aos="fade-left">
+    <div class="container">
+      <h3>Creative Portraits</h3>
+      <p>The emotions and philosophy behind every shot are what make our work stand out. Our portraits bring out the natural beauty in each person.</p>
+      <div class="portrait-grid">
+        <img src="images/portrait1.jpg" alt="Portrait 1" data-aos="zoom-in">
+        <img src="images/portrait2.jpg" alt="Portrait 2" data-aos="zoom-in">
+        <img src="images/portrait3.jpg" alt="Portrait 3" data-aos="zoom-in">
+      </div>
+    </div>
+  </section>
+  <section id="pricing" class="section pricing" data-aos="fade-up">
+  <div class="container">
+    <h3>Packages & Pricing</h3>
+    <div class="pricing-cards">
+      <div class="card">
+        <h4>Basic</h4>
+        <p class="price">$149</p>
+        <ul>
+          <li>30 Minute Session</li>
+          <li>10 Edited Photos</li>
+          <li>1 Outfit</li>
+        </ul>
+        <a href="#book" class="btn">Choose Basic</a>
+      </div>
+      <div class="card popular">
+        <h4>Standard</h4>
+        <p class="price">$299</p>
+        <ul>
+          <li>1 Hour Session</li>
+          <li>25 Edited Photos</li>
+          <li>2 Outfits</li>
+        </ul>
+        <a href="#book" class="btn">Choose Standard</a>
+      </div>
+      <div class="card">
+        <h4>Premium</h4>
+        <p class="price">$499</p>
+        <ul>
+          <li>2 Hour Session</li>
+          <li>50 Edited Photos</li>
+          <li>3 Outfits + Prints</li>
+        </ul>
+        <a href="#book" class="btn">Choose Premium</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <section id="book" class="section book" data-aos="zoom-in">
+    <div class="container">
+      <div class="book-form">
+        <h3>Book Your Appointment</h3>
+        <form>
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea placeholder="Your Message or Request" required></textarea>
+          <button type="submit" class="btn">Submit</button>
+        </form>
+      </div>
+      <div class="book-image">
+        <img src="images/book.jpg" alt="Camera Booking">
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" data-aos="fade-up">
+    <div class="container">
+      <p>© 2025 PhotoStudio. All rights reserved.</p>
+      <div class="socials">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-behance"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+
+    const toggle = document.getElementById('darkToggle');
+    toggle.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+    });
+  </script>
+</body>
+</html>
+
+
+
+
